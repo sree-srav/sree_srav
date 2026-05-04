@@ -36,6 +36,8 @@ End-to-end ML project on 100,000+ patient records. Trained and compared Gradient
 
 ## By the Numbers
 
+| | |
+|---|---|
 | 200+ | datasets automated and validated at BHIRC |
 | 60% | reduction in manual review time via Python pipelines |
 | 100K+ | patient records analyzed in ML project |
