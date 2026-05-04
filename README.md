@@ -16,11 +16,11 @@ I've spent the last few years working in research environments where the data wa
 ## What I've Built
 
 ### 🔬 Research & Analytics
-- At the **BioHealth Informatics research Center (Indiana University Indianapolis)**, I processed large-scale clinical datasets for veteran mental health research — building automated validation pipelines across 200+ datasets, cutting manual review time by 60%, and building Tableau and Power BI dashboards that tracked data quality in real time
+- At the **BioHealth Informatics research Center (Indiana University Indianapolis)**, I processed large-scale clinical datasets for veteran mental health research - building automated validation pipelines across 200+ datasets, cutting manual review time by 60%, and building Tableau and Power BI dashboards that tracked data quality in real time
 - At **HANDS in Autism (Indiana University)**, I led survey data analysis, built REDCap instruments, and translated multi-year participation data into program insights that shaped stakeholder decisions
 
 ### 🏥 Clinical Data Management
-- Managed end-to-end EHR and pharmacy data workflows across multiple dental departments using HL7 standards and AWS — surfacing adherence gaps that directly informed department policy
+- Managed end-to-end EHR and pharmacy data workflows across multiple dental departments using HL7 standards and AWS - surfacing adherence gaps that directly informed department policy
 
 ---
 
@@ -36,8 +36,6 @@ End-to-end ML project on 100,000+ patient records. Trained and compared Gradient
 
 ## By the Numbers
 
-| | |
-|---|---|
 | 200+ | datasets automated and validated at BHIRC |
 | 60% | reduction in manual review time via Python pipelines |
 | 100K+ | patient records analyzed in ML project |
